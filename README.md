@@ -19,13 +19,14 @@ Use `cleaned/` unless the worksheet says otherwise.
 | 3 | 09 Nov | Do patients with more non-motor symptoms sleep less? | `cleaned/clinical_wide_by_session.csv` | Correlation (Pearson, Spearman, Kendall), reliability |
 | 4 | 16 Nov | Does music improve motor symptoms more than audiobooks? | `cleaned/clinical_wide_by_condition.csv` | Paired vs independent t-tests, p values, effect size, power |
 | 5 | 23 Nov | Does TMT-B time change with age? | `cleaned/` and `as_collected/clinical_wide_by_session.csv` | Correlation vs regression, multiple regression, log transformation, influential cases |
+| 6 | 30 Nov | Does levodopa make motor symptoms worse? Who comes back for follow-up? | `cleaned/clinical_wide_by_session.csv` | Confounding, hierarchical regression, VIF, logistic regression |
 
 ## Before the first session
 
 - Install JASP (jasp-stats.org). Enable the Mixed Models module, which you will need later.
 - JASP needs to know that `n/a` means missing. Find out where JASP keeps its missing value codes and check that `n/a` is one of them. The raw BIDS files use `n/a`. The JASP-ready tables use empty cells, which JASP reads as missing anyway.
 
-The next worksheet appears on Friday 27 November at 08:00.
+The next worksheet appears on Friday 04 December at 08:00.
 
 ## Getting each week's materials
 
