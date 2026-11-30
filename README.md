@@ -30,7 +30,7 @@ The next worksheet appears on Friday 04 December at 08:00.
 
 ## Getting each week's materials
 
-New worksheets and data appear here a few days before each session. You never need a terminal.
+New worksheets and data appear here a few days before each session. The solutions to each worksheet appear in `solutions/` one week after the worksheet. You never need a terminal.
 
 **Option A: GitHub Desktop (recommended, once set up it is one click per week)**
 
